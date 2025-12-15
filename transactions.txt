@@ -1,0 +1,4 @@
+1001 Deposited ₹2000
+1001 Withdrawn ₹1000
+1002 Withdrawn ₹500
+1003 Deposited ₹3000
